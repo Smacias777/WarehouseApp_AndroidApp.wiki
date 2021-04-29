@@ -3,6 +3,7 @@
 JavaDoc Link: http://csweb01.csueastbay.edu/~nt3576/Project3_JavaDocs/
 
 # Scrum Project Docs
+Scrum Board
 ![](https://github.com/Smacias777/Project3/blob/master/Git%20Images/Board%20%C2%B7%20project%203%20-%20Google%20Chrome%204_29_2021%201_39_11%20AM.png)
 
 # Communications
