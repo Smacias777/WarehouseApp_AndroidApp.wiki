@@ -9,4 +9,3 @@ The main menu shows the main menu of the app with functions.
 The register class gathers the email, username, and password of the user. It checks if the fields are valid and not empty, and then successfully creates the account.
 The Scan class sets up permissions to use the camera in order to scan an item. Otherwise, it would ask for a request for the permission of the camera. It scans over an item's barcode and places it in the inventory.
 
-ZenHub: https://app.zenhub.com/workspaces/group3-project-602b0692ab601d00174c3913/board?repos=321751572
