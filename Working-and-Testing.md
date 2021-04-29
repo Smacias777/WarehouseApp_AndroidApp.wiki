@@ -1,6 +1,24 @@
 # Testing
 
 # Work Instance 1-X
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235022_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235031_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210429-000147_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235038_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235046_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235332_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235345_Project3.jpg)
+### Scanning in Activity
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235100_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235115_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235122_Project3.jpg)
+### Scanning out Activity
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235130_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235138_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235142_Project3.jpg)
+### Searching Activity
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235152_Project3.jpg)
+![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235205_Project3.jpg)
 
 
 # Database Instance 1
