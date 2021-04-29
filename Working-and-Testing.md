@@ -1,5 +1,11 @@
 # Testing
 
+Testing was done using JUnit. There were some classes that we attempted to create test classes with such as Barcode. However, classes like those only to do a single task, such as display the QR code. Therefore, there wasn't much to test in that class. Some of the other classes fell into this sort of group as well. Nevertheless, below are included some screenshots of test classes that worked successful.
+
+![](https://github.com/Smacias777/Project3/blob/master/test_screenshots/AddItemTest.PNG)
+![](https://github.com/Smacias777/Project3/blob/master/test_screenshots/LoginTest.PNG)
+![](https://github.com/Smacias777/Project3/blob/master/test_screenshots/RegisterTest.PNG)
+
 # Work Instance 1-X
 ![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235022_Project3.jpg)
 ![](https://github.com/Smacias777/Project3/blob/master/Interface%20Pics/Screenshot_20210428-235031_Project3.jpg)
